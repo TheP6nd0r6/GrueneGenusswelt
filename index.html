@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="de">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grüne Genusswelt</title>
+    <meta name="description"
+        content="Genieße köstliche pflanzliche Gerichte für eine gesunde Ernährung und einen nachhaltigen Lebensstil">
+    <meta name="author" content="Larissa Korte">
+    <meta name="robots" content="index, follow">
+    <link rel="icon" type="image/x-icon" href="images/carrot-logo.png">
+    <link rel="stylesheet" href="css/bootstrap-icons/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="css/fonts.css">
+    <link rel="stylesheet" href="css/variablen.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/sections.css">
+</head>
+
+<body>
+
+    <header>
+        <nav class="flex align-center px-2 py-2">
+            <div class="logo">
+                <img src="images/carrot-logo.png" alt="Das Karotten-Logo der Firma">
+            </div>
+            <ul class="flex">
+                <li><a href="#rezepte">Rezepte</a></li>
+                <li><a href="#about">Über Uns</a></li>
+                <li><a href="#newsletter">Newsletter</a></li>
+                <li><a href="#kontakt">Kontakt</a></li>
+
+            </ul>
+            <div class="flex icons">
+                <i class="bi bi-heart"></i>
+                <i class="bi bi-search"></i>
+            </div>
+            <button onclick="openNav()" class="hamburger"><i class="bi bi-list"></i></button>
+        </nav>
+        <!-- Overlay -->
+        <div id="myNav" class="overlay display-none py-2 px-2">
+            <button onclick="closeNav()" class="closebtn">
+                <i class="bi bi-x-lg"></i>
+            </button>
+            <br><br>
+            <div class="flex overlay-content">
+                <ul class="flex overlay-content">
+                    <li><a href="#rezepte">Rezepte</a></li>
+                    <li><a href="#about">Über Uns</a></li>
+                    <li><a href="#newsletter">Newsletter</a></li>
+                    <li><a href="#kontakt">Kontakt</a></li>
+                </ul>
+            </div>
+        </div>
+
+    </header>
+    <main>
+        <section class="flex align-center hero">
+            <div class="flex px-3 py-3 cta">
+                <div>
+                    <h1>Grüne Genusswelt</h1>
+                    <p class="byline">Entdecke die Vielfalt der nachhaltigen Küche</p>
+                </div>
+                <p>Genieße köstliche pflanzliche Gerichte für eine gesunde Ernährung und einen nachhaltigen Lebensstil
+                </p>
+
+                <div class="flex buttons-container">
+                    <a class="btn-secondary buttons" href="about">Mehr Erfahren</a><a class="btn-primary buttons"
+                        href="rezepte">Rezepte Stöbern</a>
+                </div>
+            </div>
+        </section>
+        <!-- Neue Rezepte -->
+        <section class="flex align-center py-4 neue-rezepte">
+            <h2>Neue Rezepte</h2>
+            <div class="card-container">
+                <div class="card">
+                    <div>
+                        <img src="images/rezept-1.jpg" alt="Quinoa-Power-Bowl mit geröstetem Gemüse">
+                        <h3>Quinoa-Power-Bowl mit geröstetem Gempüse</h3>
+                    </div>
+                    <a class="btn-primary buttons">Zum Rezept <i class=" bi bi-arrow-right"></i></a>
+                </div>
+                <div class="card">
+                    <div>
+                        <img src="images/rezept-2.jpg" alt="Bunte Gemüsepfanne mit aromatichem Knoblauch-Dressing">
+                        <h3>Bunte Gemüsepfanne mit aromatichem Knoblauch-Dressing</h3>
+                    </div>
+                    <a class="btn-primary buttons" href="#">Zum Rezept <i class=" bi bi-arrow-right"></i></a>
+                </div>
+                <div class="card">
+                    <div>
+                        <img src="images/rezept-3.jpg" alt="Vegane Lasagne mit cremiger Cashew-Bechamel">
+                        <h3>Vegane Lasagne mit cremiger Cashew-Bechamel</h3>
+                    </div>
+                    <a class="btn-primary buttons" href="#">Zum Rezept <i class=" bi bi-arrow-right"></i></a>
+                </div>
+                <div class="card">
+                    <div>
+                        <img src="images/rezept-4.jpg" alt="Quinoa-Power-Bowl mit geröstetem Gemüse">
+                        <h3>Asiatische Pfanne mit Teriyaki-Tofu undknackigem Gempüse</h3>
+                    </div>
+                    <a class="btn-primary buttons" href="#">Zum Rezept <i class=" bi bi-arrow-right"></i></a>
+                </div>
+            </div>
+        </section>
+        <!-- Über Uns Sektion -->
+        <section class="flex justify-center align-center px-2 py-4 about">
+            <div>
+                <img src="images/gg-profile-pic.jpg" alt="Eine Person die Gemüse schneidet">
+            </div>
+            <div class="about-text">
+                <h2>Über Uns</h2>
+                <p class="byline">Leidenschaftliche Verfechter einer gesunden und nachhaltigen Ernährung</p>
+                <p>Wir glauben fest daran, dass veganes Essen nicht nur gut für unseren Körper, sondern auch für unseren
+                    Planeten ist. Unsere Mission ist es, Menschen zu inspirieren und zu unterstützen, köstliche vegane
+                    Gerichte zu entdecken und in ihren Alltag zu integrieren. <br><br>
+
+                    Bei Grüne Genußwelt findest du eine vielfältige Auswahl an einfachen und kreativen veganen Rezepten,
+                    die sowohl erfahrene Köche als auch Anfänger ansprechen. Von herzhaften Hauptgerichten über
+                    erfrischende Salate bis hin zu verlockenden Desserts - unsere Rezepte sind voller Geschmack und
+                    Gesundheit. <br><br>
+
+                    Wir glauben, dass eine pflanzliche Ernährung nicht nur den Tieren, sondern auch der Umwelt
+                    zugutekommt. Indem wir tierische Produkte durch köstliche pflanzliche Alternativen ersetzen, tragen
+                    wir dazu bei, den ökologischen Fußabdruck zu verringern und eine nachhaltigere Zukunft für alle zu
+                    schaffen.</p>
+            </div>
+        </section>
+
+        <!-- Newsletter -->
+        <section class="flex justify-center text-align-center px-2 py-4 newsletter">
+            <div>
+                <h2>Abonniere unseren Newsletter</h2>
+                <p class="byline">Jeden Tage in neues Rezept in deiner Inbox. Lecker, nachhaltig und vielfältig.</p>
+            </div>
+            <form action="#" method="post" class="flex newsletter-form">
+                <div class="flex justify-center checkboxes">
+                    <div class="flex checkbox-1">
+                        <input type="checkbox" id="weekly" name="weekly"> <label for="weekly">Wöchentliche News</label>
+                    </div>
+                    <div class="flex checkbox-2">
+                        <input type="checkbox" id="daily" name="daily"> <label for="daily">Tägliche Rezepte</label>
+                    </div>
+                </div>
+                <div class="flex justify-center anmelden">
+                    <div class="flex text-align-left">
+                        <label for="email">E-Mail Adresse</label>
+                        <input type="email" name="email" id="email" placeholder="E-Mail Adresse">
+                    </div>
+                    <input class="btn-primary buttons" type="submit" value="Anmelden">
+                </div>
+            </form>
+        </section>
+    </main>
+
+    <footer class="flex px-4 py-4">
+        <div>
+            <h4>Kontakt</h4>
+            <p>Frankfurter Tor 93 <br>10243 Berlin</p>
+            <p> <a href="tel:0191234567">0191234567</a>
+                <br><a href="mailto:info@genuss.com">info@genuss.com</a>
+            </p>
+        </div>
+        <div>
+            <h4>Rechtliches</h4>
+            <ul>
+                <li> <a href="#"></a>Datenschutz</li>
+                <li><a href="#"></a>Impressum</li>
+            </ul>
+        </div>
+        <div class="flex social-icons">
+            <a href="#"><i class="bi bi-instagram"></i></a>
+            <a href="#"><i class="bi bi-facebook"></i></a>
+            <a href="#"><i class="bi bi-pinterest"></i></a>
+        </div>
+    </footer>
+    <script>
+        function openNav() {
+            document.getElementById("myNav").classList.add("display-block");
+            document.querySelector("body").style.overflow = "hidden";
+        }
+
+        function closeNav() {
+            document.getElementById("myNav").classList.remove("display-block");
+            document.querySelector("body").style.overflow = "visible";
+        }
+    </script>
+</body>
+
+</html>
